@@ -10,9 +10,9 @@ const Hero: React.FC = () => {
       </div>
       
       <div className="container hero-content">
-        <h1 className="hero-title animate-fade-in">
-          FAROUJI
-        </h1>
+        <div className="hero-logo-container animate-fade-in">
+          <img src="/images/0012.png" alt="Farouji Logo" className="hero-logo-img" />
+        </div>
         <h2 className="hero-subtitle animate-fade-in delay-100">
           دجاج مشوي على الفحم
         </h2>
