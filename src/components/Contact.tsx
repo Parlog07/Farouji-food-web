@@ -17,6 +17,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <h4 className="contact-label">Call for Delivery</h4>
+                  <p>0661 151 769 (Main WhatsApp)</p>
                   <p>0700 786 679 (Darb Ghallef)</p>
                   <p>0668 985 799 (Ain Sebaa)</p>
                   <p>0782 813 725 (Darb Sultan)</p>
@@ -36,7 +37,7 @@ const Contact = () => {
               </div>
             </div>
 
-            <a href="https://wa.me/212700786679" target="_blank" rel="noreferrer" className="btn btn-primary whatsapp-btn">
+            <a href="https://wa.me/212661151769" target="_blank" rel="noreferrer" className="btn btn-primary whatsapp-btn">
               <MessageCircle size={20} /> Order via WhatsApp
             </a>
           </div>

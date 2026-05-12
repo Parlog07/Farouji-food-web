@@ -24,7 +24,7 @@ const Hero = () => {
         
         <div className="hero-actions animate-fade-in delay-300">
           <a href="#menu" className="btn btn-primary">View Menu</a>
-          <a href="https://wa.me/212700786679" target="_blank" rel="noreferrer" className="btn btn-secondary">Order Now</a>
+          <a href="https://wa.me/212661151769" target="_blank" rel="noreferrer" className="btn btn-secondary">Order Now</a>
         </div>
       </div>
     </section>

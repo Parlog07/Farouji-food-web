@@ -27,7 +27,7 @@ const Navbar = () => {
           <a href="#menu" onClick={() => setMobileMenuOpen(false)}>Menu</a>
           <a href="#features" onClick={() => setMobileMenuOpen(false)}>Why Us</a>
           <a href="#contact" onClick={() => setMobileMenuOpen(false)}>Contact</a>
-          <a href="https://wa.me/212700786679" target="_blank" rel="noreferrer" className="btn btn-primary nav-cta">
+          <a href="https://wa.me/212661151769" target="_blank" rel="noreferrer" className="btn btn-primary nav-cta">
             Order Now
           </a>
         </div>
