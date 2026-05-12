@@ -58,3 +58,19 @@
   color: var(--text-muted);
   font-size: 1rem;
 }
+/* Tablet & Mobile Responsiveness */
+@media (max-width: 1024px) {
+  .feature-card {
+    padding: 2rem 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .feature-title {
+    font-size: 1.6rem;
+  }
+  
+  .features-grid {
+    gap: 1.5rem;
+  }
+}

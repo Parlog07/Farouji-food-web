@@ -1,4 +1,3 @@
-import React from 'react';
 import { Leaf, Flame, Truck, Award } from 'lucide-react';
 import './Features.css';
 
@@ -29,7 +28,7 @@ const features = [
   }
 ];
 
-const Features: React.FC = () => {
+const Features = () => {
   return (
     <section id="features" className="features section-padding">
       <div className="container">

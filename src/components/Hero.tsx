@@ -1,7 +1,6 @@
-import React from 'react';
 import './Hero.css';
 
-const Hero: React.FC = () => {
+const Hero = () => {
   return (
     <section id="home" className="hero">
       <div className="hero-bg">

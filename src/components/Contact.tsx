@@ -1,8 +1,7 @@
-import React from 'react';
 import { Phone, MapPin, MessageCircle } from 'lucide-react';
 import './Contact.css';
 
-const Contact: React.FC = () => {
+const Contact = () => {
   return (
     <section id="contact" className="contact section-padding">
       <div className="container">

@@ -1,7 +1,7 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import './Effects.css';
 
-const Effects: React.FC = () => {
+const Effects = () => {
   const [embers, setEmbers] = useState<Array<{ id: number; left: string; delay: string; duration: string; size: string }>>([]);
 
   useEffect(() => {

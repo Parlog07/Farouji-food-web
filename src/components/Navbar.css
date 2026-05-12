@@ -72,6 +72,10 @@
 }
 
 @media (max-width: 768px) {
+  .logo {
+    font-size: 2rem;
+  }
+
   .mobile-toggle {
     display: block;
   }
@@ -95,5 +99,11 @@
 
   .nav-links.active {
     right: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo {
+    font-size: 1.8rem;
   }
 }

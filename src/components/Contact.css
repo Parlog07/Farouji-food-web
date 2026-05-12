@@ -102,3 +102,26 @@
     height: 400px;
   }
 }
+
+@media (max-width: 768px) {
+  .contact-info {
+    padding: 2.5rem 1.5rem;
+  }
+  
+  .contact-intro {
+    font-size: 1rem;
+    margin-bottom: 2rem;
+  }
+  
+  .contact-label {
+    font-size: 1.3rem;
+  }
+  
+  .contact-item {
+    gap: 1rem;
+  }
+  
+  .contact-map {
+    height: 300px;
+  }
+}
